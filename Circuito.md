@@ -6,4 +6,4 @@ Para realizar esta práctica se utilizó un display de siete segmentos con matr�
   <img src="https://github.com/user-attachments/assets/73de833e-0f3e-474a-9e74-2b5357fd5b1a" width="300">
 </div>
 <br>
-Como se puede observar en la imagen del circuito, cada una de las salidas digitales de la Raspberry está conectada a segmentos del display (a, b, c, d, e, f, g). Por ende, se conectaron los segmentos del display a los siguientes GPIOS: 17, 27, 22, 5, 6, 13, 19, 26. 
+Como se puede observar en la imagen del circuito, cada una de las salidas digitales de la Raspberry está conectada a segmentos del display (a, b, c, d, e, f, g). Por ende, se conectaron los segmentos del display a los siguientes GPIOS: 17, 27, 22, 5, 6, 13, 19, 26. De igual forma, los pines de VCC fueron conectados a la línea de 5 V del pin 2 de la Raspberry Pi mediante una resistencia, permitiendo así la correcta polarización del display.
