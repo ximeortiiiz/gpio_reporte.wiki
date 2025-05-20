@@ -1,1 +1,0 @@
-Para esta práctica utilizamos los pines de propósito general (GPIO) en una Raspberry. La práctica consistió en hacer un contador (0-16 en hexadecimal) con ayuda de un display de 7 segmentos, para ello se definen primero las salidas digitales y después se programa como funcionará el contador.
