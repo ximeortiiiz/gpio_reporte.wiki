@@ -49,13 +49,17 @@ number_map = {
 
 ### 3. Configuración de GPIO
 
-Se establece el modo BCM y se desactivan las advertencias. Luego se configura cada pin de salida y se deja en estado alto (apagado en cátodo común):
+Se establece el modo BCM y se desactivan las advertencias:
 
 ```python
 GPIO.setmode(GPIO.BCM)
 GPIO.setwarnings(False)
 
 pin_list = [17, 27, 22, 5, 6, 13, 19, 26]
+```
+
+Luego se configura cada pin de salida y se deja en estado alto (apagado en anodo común):
+```python
 
 GPIO.setup(17, GPIO.OUT)
 GPIO.output(17, 1)
