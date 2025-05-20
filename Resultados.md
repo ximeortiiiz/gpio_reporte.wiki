@@ -28,3 +28,10 @@ Durante el desarrollo de la práctica se presentaron varios errores comunes rela
 * Pines GPIO utilizados: 17, 27, 22, 5, 6, 13, 19, 26. Estos fueron asignados a los segmentos a-g del display.
 * Display: Display de 7 segmentos de ánodo común
 * Alimentación: Pines de saalida de 5 V con resistencias de 1 kOhm conectadas a cada pin VCC para protección.
+
+---
+### Imágenes de los resultados
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/73de833e-0f3e-474a-9e74-2b5357fd5b1a" width="300">
+</div>
+<br>
