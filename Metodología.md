@@ -1,6 +1,31 @@
 ## Display de 7 segmentos con Raspberry Pi
 
-Muestra dígitos hexadecimales (0–9, A–F) en un display de 7 segmentos, recorriéndolos cada segundo.
+
+---
+
+### Diseño de la solución propuesta
+
+**Objetivo**: Controlar un display de 7 segmentos mediante una Raspberry Pi para mostrar una secuencia de dígitos.
+
+* **Entradas**:
+
+  * Señal de temporización generada por `sleep(1)`.
+  * Patrón de segmentos definido en `number_map`.
+* **Salidas**:
+
+  * Nivel lógico en cada pin GPIO de `pin_list` para encender/apagar segmentos.
+* **Condiciones de operación**:
+
+  * Alimentación estable de la Raspberry Pi (5 V) y del display.
+  * Resistencias de 220 Ω en serie con cada segmento.
+  * Ambiente libre de interferencias electromagnéticas.
+
+**Estrategia de diseño**:
+
+1. Mapear cada dígito a un patrón de 7 bits.
+2. Configurar pines GPIO como salidas.
+3. Iterar secuencialmente sobre los mapas correspondientes a cada dígito.
+4. Pausar 1 s entre actualizaciones para visibilidad.
 
 
 
@@ -13,8 +38,9 @@ from time import sleep
 import RPi.GPIO as GPIO
 ```
 
-* **sleep**: Pausa la ejecución.
-* **RPi.GPIO**: Controla los pines GPIO.
+> **sleep**: Pausa la ejecución.
+
+> **RPi.GPIO**: Controla los pines GPIO.
 
 ---
 
