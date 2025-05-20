@@ -92,7 +92,7 @@ Recorre cada número en **number\_map**, aplica el patrón de segmentos y espera
 ```python
 while True:
     for number in number_map: # Recorrer todos los dígitos a contar
-        for i, high in enumerate(number_map[number]): # Recorrer todos los indices (0 o 1) para cada pin, y activarlo 
+        for i, high in enumerate(number_map[number]): # Recorrer todos los índices (0 o 1) para cada pin, y activarlo 
             GPIO.output(pin_list[i], not high)
         sleep(1)
 ```
