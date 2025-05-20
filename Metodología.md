@@ -126,7 +126,7 @@ while True:
 > **not high** invierte el bit para encender en anodo común.
 
 ---
-### Circuito con Display de 7 segmentos**
+### Circuito con Display de 7 segmentos
 
 Para realizar esta práctica se utilizó un display de siete segmentos con matrícula GM15611AURB. Este display es de ánodo común, por lo que todos los ánodos de los segmentos están conectados a un pin común, en este caso el voltaje positivo (5V). Asimismo, a diferencia de un display de 7 segmentos de cátodo común, para encender la tira de leds de nuestro circuito se necesita un nivel lógico bajo en cada uno de los pines del cátodo para encender el segmento. A continuación se muestra una imagen del circuito elaborado para esta práctica.
 
