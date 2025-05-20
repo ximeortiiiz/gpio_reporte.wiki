@@ -4,6 +4,8 @@
 * Pablo Armando MacBeath Milián
 * Ximena Ortíz Gómez
 * María José Croche Álvarez
+---
+### ¿Qué se va a realizar?
 
 En esta práctica se observó la forma en la que operan y se configuran los pines de propósito general (GPIO) de la Raspberry. Para ello se comenzará con definir a los pines de la Raspberry como salidas digitales. Por ende, se programará un contador ascendente de 0 a F con un display de 7 segmentos de ánodo común. Consecuentemente, se definirán 7 pines de propósito general como salidas digitales y se conectan cada una de ellas a los pines correspondientes del display. Durante la actividad se programará la secuencia de 16 dígitos y se establecerá un intervalo de un segundo entre cada transición para visualizar claramente el avance del contador.
 
