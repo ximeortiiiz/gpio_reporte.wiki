@@ -33,5 +33,13 @@ Durante el desarrollo de la práctica se presentaron varios errores comunes rela
 ### Imágenes de los resultados
 <div align="center">
   <img src="https://github.com/user-attachments/assets/73de833e-0f3e-474a-9e74-2b5357fd5b1a" width="300">
+  <p><em>Foto de resultado de práctica mostrando el número 9 </em></p>
 </div>
 <br>
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/3f667a0f-e7f7-4fa2-a982-57ad4156d4d4" width="300">
+  <p><em>Foto de resultado de práctica  mostrando el número 4 </em></p>
+</div>
+<br>
+
