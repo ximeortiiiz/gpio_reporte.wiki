@@ -1,18 +1,26 @@
-## Librerias
-Para trabajar necesitamos dos librerias:
-> Time:
-* Usamos la funcion sleep para poder parar por un segundo y que despues siga, dando asi la funcionalidad de contador
+## Display de 7 segmentos con Raspberry Pi
 
-> RPi.GPIO:
-* * Para poder acceder a los pines GPIO de la raspberry
+Muestra dígitos hexadecimales (0–9, A–F) en un display de 7 segmentos, recorriéndolos cada segundo.
+
+
+
+### 1. Importación de librerías
+
+Se importan las funciones necesarias:
 
 ```python
 from time import sleep
 import RPi.GPIO as GPIO
 ```
-## Mapa de numeros
 
-* Se usa un mapa de listas, donde las keys representan cada uno de los numeros a contar, y los values son una lista de 0 y 1 representando que segmento se va a prender
+* **sleep**: Pausa la ejecución.
+* **RPi.GPIO**: Controla los pines GPIO.
+
+---
+
+### 2. Mapeo de dígitos a segmentos
+
+El diccionario **number\_map** asocia cada carácter con una lista de 7 bits:
 
 ```python
 number_map = {
@@ -35,7 +43,56 @@ number_map = {
 }
 ```
 
-## GPIO Setup
+* Cada lista indica qué segmentos (a–g) se activan (1) o apagan (0).
 
-* Se le indica a la libreria de GPIO que modo vamos a usar
-> Usamos GPIO.BCM (Broadcom chip-specific pin) significando que vamos a especificar el numero de pin que queremos usar
+---
+
+### 3. Configuración de GPIO
+
+Se establece el modo BCM y se desactivan las advertencias. Luego se configura cada pin de salida y se deja en estado alto (apagado en cátodo común):
+
+```python
+GPIO.setmode(GPIO.BCM)
+GPIO.setwarnings(False)
+
+pin_list = [17, 27, 22, 5, 6, 13, 19, 26]
+
+GPIO.setup(17, GPIO.OUT)
+GPIO.output(17, 1)
+
+GPIO.setup(27, GPIO.OUT)
+GPIO.output(27, 1)
+
+GPIO.setup(22, GPIO.OUT)
+GPIO.output(22, 1)
+
+GPIO.setup(5, GPIO.OUT)
+GPIO.output(5, 1)
+
+GPIO.setup(6, GPIO.OUT)
+GPIO.output(6, 1)
+
+GPIO.setup(13, GPIO.OUT)
+GPIO.output(13, 1)
+
+GPIO.setup(19, GPIO.OUT)
+GPIO.output(19, 1)
+```
+
+---
+
+### 4. Bucle principal
+
+Recorre cada número en **number\_map**, aplica el patrón de segmentos y espera 1 segundo:
+
+```python
+while True:
+    for number in number_map:
+        print("Key:", number)
+        for i, high in enumerate(number_map[number]):
+            GPIO.output(pin_list[i], not high)
+        sleep(1)
+```
+
+> **not high** invierte el bit para encender en anodo común.
+
