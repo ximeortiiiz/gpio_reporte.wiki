@@ -1,0 +1,1 @@
+Para realizar esta práctica se utilizó un display de siete segmentos con matrícula GM15611AURB. Este display es de ánodo común, por lo que todos los anodos de los segmentos están conectados a un pin común, en este caso el voltaje positivo. Asimismo, para encender el led, se necesita un nivel lógico bajo
