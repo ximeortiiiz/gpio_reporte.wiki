@@ -27,7 +27,7 @@
 3. Iterar secuencialmente sobre los mapas correspondientes a cada dígito.
 4. Pausar 1 s entre actualizaciones para visibilidad.
 
-
+## <a href=https://github.com/ximeortiiiz/gpio_reporte/blob/main/main.py>Codigo</a>
 
 ### 1. Importación de librerías
 
